@@ -145,6 +145,12 @@ body {
     text-decoration: none;
 }
 
+.cv-header__socials {
+    display: flex;
+    justify-content: flex-end;
+    gap: 3mm;
+}
+
 /* =========================
     SECTIONS
    ========================= */
