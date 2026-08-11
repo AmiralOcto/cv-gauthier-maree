@@ -2,6 +2,11 @@
 
 CV personnel réalisé en HTML et CSS dans le cadre de ma recherche de stage en développement .NET / C#.
 
+## Voir le CV
+
+Version en ligne :  
+https://amiralocto.github.io/cv-gauthier-maree/
+
 ## Objectif
 
 Recherche d'un stage de 3 mois en développement .NET / C#.
