@@ -1,0 +1,371 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+
+:root {
+    --navy-950: #041017;
+    --navy-900: #081A26;
+    --navy-700: #123247;
+
+    --gold-500: #C6A15B;
+    --gold-600: #B88A32;
+
+    --ivory-100: #F3EFE5;
+    --slate-400: #8FA1AA;
+
+    --font-heading: "Space Grotesk", sans-serif;
+    --font-body: "Inter", sans-serif;
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+
+@page {
+    size: A4;
+    margin: 0;
+}
+
+
+body {
+    margin: 0;
+
+    font-family: var(--font-body);
+    color: var(--navy-950);
+
+    background: #e5e5e5;
+}
+
+
+.cv-page {
+    width: 210mm;
+    min-height: 297mm;
+
+    margin: 20px auto;
+    padding: 8mm 16mm;
+
+    background: white;
+}
+
+
+@media print {
+
+    body {
+        background: white;
+    }
+
+    .cv-page {
+        margin: 0;
+    }
+}
+
+/* =========================
+    HEADER
+   ========================= */
+
+.cv-header {
+    display: grid;
+    grid-template-columns: 28mm 1fr auto;
+    align-items: center;
+    gap: 6mm;
+
+    padding-bottom: 4mm;
+    border-bottom: 1px solid var(--gold-500);
+}
+
+
+.cv-header__photo {
+    width: 28mm;
+    height: 28mm;
+
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.cv-header__photo img {
+    width: 140%;
+    height: 140%;
+
+    object-fit: cover;
+
+    transform: translate(-19%, 0%);
+}
+
+
+.cv-header__identity h1 {
+    margin: 0;
+
+    font-family: var(--font-heading);
+    font-size: 22pt;
+    line-height: 1;
+    text-transform: uppercase;
+
+    color: var(--navy-950);
+}
+
+
+.cv-header__job {
+    margin: 3mm 0 0;
+
+    font-family: var(--font-heading);
+    font-size: 9pt;
+    font-weight: 600;
+    text-transform: uppercase;
+
+    color: var(--navy-700);
+}
+
+
+.cv-header__internship {
+    margin: 1.5mm 0 0;
+
+    font-family: var(--font-heading);
+    font-size: 8.5pt;
+    font-weight: 600;
+    text-transform: uppercase;
+
+    color: var(--gold-600);
+}
+
+
+.cv-header__contact {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 1.5mm;
+
+    font-size: 7.5pt;
+    line-height: 1.2;
+}
+
+
+.cv-header__contact a {
+    color: var(--navy-700);
+    text-decoration: none;
+}
+
+/* =========================
+    SECTIONS
+   ========================= */
+
+.section-title {
+    margin: 0 0 3mm;
+
+    font-family: var(--font-heading);
+    font-size: 9pt;
+    font-weight: 600;
+    text-transform: uppercase;
+
+    color: var(--gold-600);
+}
+
+
+.profile {
+    padding-block: 4mm;
+}
+
+
+.profile p {
+    max-width: 165mm;
+    margin: 0;
+
+    font-size: 8.5pt;
+    line-height: 1.4;
+}
+
+/* =========================
+    MAIN LAYOUT
+   ========================= */
+
+.cv-content {
+    display: grid;
+    grid-template-columns: minmax(0, 68fr) minmax(0, 32fr);
+}
+
+.cv-content__main {
+    padding-right: 7mm;
+}
+
+.cv-content__sidebar {
+    padding-left: 7mm;
+
+    border-left: 1px solid rgba(18, 50, 71, 0.2);
+}
+
+/* =========================
+    CV ITEMS
+   ========================= */
+
+.cv-section {
+    margin-bottom: 3mm;
+}
+
+
+.cv-item {
+    margin-bottom: 2.5mm;
+}
+
+
+.cv-item__header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4mm;
+}
+
+
+.cv-item__header h3 {
+    margin: 0;
+
+    font-family: var(--font-heading);
+    font-size: 9pt;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+
+.cv-item__header span {
+    flex-shrink: 0;
+
+    font-size: 7.5pt;
+    font-weight: 500;
+
+    color: var(--navy-700);
+}
+
+
+.cv-item__meta {
+    margin: 1mm 0;
+
+    font-size: 7.5pt;
+    font-weight: 600;
+
+    color: var(--gold-600);
+}
+
+
+.cv-item>p:last-child {
+    margin: 0;
+
+    font-size: 8.5pt;
+    line-height: 1.4;
+}
+
+/* =========================
+    SIDEBAR
+   ========================= */
+
+.sidebar-section {
+    margin-bottom: 6mm;
+}
+
+.skill-group {
+    margin-bottom: 4mm;
+}
+
+.skill-group h3 {
+    margin: 0 0 1mm;
+
+    font-family: var(--font-heading);
+    font-size: 7.5pt;
+    font-weight: 600;
+    text-transform: uppercase;
+
+    color: var(--navy-700);
+}
+
+.skill-group p {
+    margin: 0 0 1mm;
+
+    font-size: 8.5pt;
+    line-height: 1.4;
+}
+
+.skill-group--learning {
+    padding-top: 3mm;
+    border-top: 1px solid rgba(18, 50, 71, 0.2);
+}
+
+/* ---------- Approach ---------- */
+
+.approach {
+    padding-top: 5mm;
+    border-top: 1px solid rgba(18, 50, 71, 0.2);
+}
+
+.approach-item {
+    margin-bottom: 4mm;
+}
+
+.approach-item h3 {
+    margin: 0 0 1mm;
+
+    font-family: var(--font-heading);
+    font-size: 7.5pt;
+    font-weight: 600;
+    text-transform: uppercase;
+
+    color: var(--navy-700);
+}
+
+.approach-item p {
+    margin: 0;
+
+    font-size: 8.5pt;
+    line-height: 1.4;
+}
+
+/* ---------- Languages ---------- */
+
+.languages {
+    padding-top: 5mm;
+    border-top: 1px solid rgba(18, 50, 71, 0.2);
+}
+
+.language-item {
+    margin-bottom: 3mm;
+}
+
+.language-item h3 {
+    margin: 0 0 1mm;
+
+    font-family: var(--font-heading);
+    font-size: 7.5pt;
+    font-weight: 600;
+    text-transform: uppercase;
+
+    color: var(--navy-700);
+}
+
+.language-item p {
+    margin: 0;
+
+    font-size: 8.5pt;
+    line-height: 1.4;
+}
+
+@media print {
+
+    html,
+    body {
+        width: 210mm;
+        height: 297mm;
+    }
+
+    body {
+        margin: 0;
+        background: white;
+    }
+
+    .cv-page {
+        width: 210mm;
+        height: 297mm;
+        min-height: 0;
+
+        margin: 0;
+        padding: 8mm 16mm;
+
+        overflow: hidden;
+    }
+}
